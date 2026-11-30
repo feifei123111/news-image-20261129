@@ -10,12 +10,12 @@ Running `main.py` places an exact copy of the finished `entry.png` at `$MAKEFUN_
 
 ## On the page
 
-- **Lead** — Spain swings right: the People's Party (133 seats) and Vox (52) win a majority; Pedro Sánchez concedes after eight years (Guardian, CBS).
-- **Illustrated** — two tankers hit mines in the Strait of Hormuz (Middle East Eye, CBS); Russia says 1,246 Ukrainian drones were downed in a night (CBS, Euronews); Taiwan's DPP gains in local elections and the KMT holds Taipei (Guardian, BBC); Pakistan sends troops to defend Saudi Arabia (PBS, BBC); the Kunar school blast toll rises to 10 students; tens of thousands rally in Tbilisi for the EU path; 2,000 migrants reach Crete in a day; Swiss voters ease arms exports and ban loud fireworks; measles deaths hit a historic low, the WHO says; Antonelli wins the Qatar Grand Prix.
+- **Lead** — Spain swings right: the People's Party (134 seats) and Vox (52) win a majority; Pedro Sánchez concedes after eight years (Guardian, CBS).
+- **Illustrated** — two tankers hit mines in the Strait of Hormuz (Xinhua, Reuters); Russia says 1,017 Ukrainian drones were downed overnight (AP); Taiwan's DPP gains in local elections and the KMT holds Taipei (Guardian, BBC); Pakistan sends troops to defend Saudi Arabia (PBS, BBC); the Kunar school blast toll rises to 22; tens of thousands rally in Tbilisi for the EU path; 2,000 migrants reach Crete in a day; Swiss voters ease arms exports and ban loud fireworks; Niger sanctions CNPC over oil pledges (AFP); Antonelli wins the Qatar Grand Prix.
 - **Map** — 15 numbered places: Madrid, Hormuz, Zaporizhzhia, Jeddah, Taipei, Asadabad, Tbilisi, Crete, Switzerland, Bologna, The Hague, Kohlu, West Kordofan, Melbourne, Gopalganj.
-- **Grid and in brief** — Eisenkot ends unity talks with Netanyahu; Israel approves a pilot Gaza stabilisation force; Duterte's ICC trial opens on Monday; Myanmar airstrikes kill 60+; drone attacks kill 14 in West Kordofan; 11 coal miners killed in Balochistan; plus 20 one-line briefs from France's credit outlook to the LA aftershocks.
-- **Strips** — Italy beat Spain 2-1 for a fourth straight Davis Cup; S&P 500 +1.6%, Shanghai +3.73%, Brent $90.84.
-- **Date check** — every story first reported on Sunday 29 November 2026, checked against wire datelines (Reuters, AP, AFP, BBC, The Guardian, France 24, Al Jazeera). Left out on purpose: the Kunar school blast itself (Sat 28 Nov — only its rising toll is Sunday's news) and the Macy's parade (Thu 26 Nov).
+- **Grid and in brief** — Eisenkot ends unity talks with Netanyahu; Israel approves a pilot Gaza stabilisation force; Duterte's ICC trial opens on Monday; Myanmar airstrikes kill 70+; drone attacks kill 14 in West Kordofan; 11 coal miners killed in Balochistan; plus 20 one-line briefs from France's credit outlook to the LA aftershocks.
+- **Strips** — Italy beat Spain 2-1 for a fourth straight Davis Cup; NZ lead India by 243 in the 2nd Test; markets at the Friday 27 November close: S&P 500 +1.6%, Shanghai +3.73%, Brent $90.84.
+- **Date check** — every story first reported on Sunday 29 November 2026, checked against wire datelines (Reuters, AP, AFP, BBC, The Guardian, France 24, Al Jazeera). Left out on purpose: the Kunar school blast itself (Sat 28 Nov — only its rising toll, to 22, is Sunday's news), the Macy's parade (Thu 26 Nov), the WHO measles report (Fri 27 Nov), the Libertadores final (Sat 28 Nov) and the United Fidelity bank failure (Fri 27 Nov).
 
 ## How it is made
 

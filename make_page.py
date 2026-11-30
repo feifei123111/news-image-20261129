@@ -126,7 +126,7 @@ def illustrated(draw, page, x, y, w, picture, kicker, colour, headline,
 LEAD = {
     "kicker": "SPAIN  -  THE DAY'S TOP STORY",
     "headline": "Spain swings right: PP and Vox win a majority",
-    "summary": ("Pedro Sanchez conceded after the People's Party won 133 seats "
+    "summary": ("Pedro Sanchez conceded after the People's Party won 134 seats "
                 "and Vox 52, above the 176 needed for a majority. Turnout was "
                 "the highest in decades. (Guardian, CBS)"),
     "img": "spain-election.jpg",
@@ -135,10 +135,10 @@ LEAD = {
 ROW_A = [
     {"img": "hormuz-tankers.jpg", "kicker": "STRAIT OF HORMUZ  -  CONFLICT",
      "colour": RED, "headline": "Two tankers hit mines in Hormuz",
-     "summary": "Iran's Guards said two tankers struck mines; US forces disabled a ship breaching the blockade. (Middle East Eye, CBS)"},
+     "summary": "Iran's Guards said two tankers struck mines and caught fire; the claim is unverified. (Xinhua, Reuters)"},
     {"img": "ukraine-drones.jpg", "kicker": "UKRAINE  -  CONFLICT",
-     "colour": RED, "headline": "Russia says 1,246 drones downed in a night",
-     "summary": "Strikes across Ukraine killed at least 10 people, including in Zaporizhzhia, Odesa and Kharkiv. (CBS, Euronews)"},
+     "colour": RED, "headline": "Russia says 1,017 drones downed overnight",
+     "summary": "Six people were killed on Sunday, five in Ukraine and one in Belgorod. (AP)"},
     {"img": "taiwan-vote.jpg", "kicker": "TAIWAN  -  ASIA",
      "colour": TEAL, "headline": "DPP gains in local elections; KMT holds Taipei",
      "summary": "Voters backed ending the nuclear-free policy; Beijing said reunification cannot be stopped. (BBC)"},
@@ -148,11 +148,11 @@ ROW_A = [
 ]
 
 MAP_SMALL = [
-    {"img": "afghan-school.jpg", "headline": "School blast toll rises to 10 students"},
+    {"img": "afghan-school.jpg", "headline": "School blast toll rises to 22"},
     {"img": "georgia-rally.jpg", "headline": "Tens of thousands rally in Tbilisi for EU path"},
     {"img": "crete-migrants.jpg", "headline": "2,000 migrants reach Crete in a day"},
     {"img": "swiss-vote.jpg", "headline": "Swiss ease arms exports, ban loud fireworks"},
-    {"img": "measles-vaccine.jpg", "headline": "Measles deaths hit a historic low, WHO says"},
+    {"img": "niger-oil.jpg", "headline": "Niger sanctions CNPC over oil pledges"},
     {"img": "qatar-gp.jpg", "headline": "Antonelli wins the Qatar Grand Prix"},
 ]
 
@@ -163,7 +163,7 @@ GRID = [
      "First deployment under the US plan. (France 24)"),
     ("Duterte's ICC trial opens on Monday",
      "Faces charges over his drug war. (CBC, BBC)"),
-    ("Myanmar airstrikes kill 60+, hit wedding",
+    ("Myanmar airstrikes kill 70+, hit wedding",
      "Hit a wedding venue, a market and homes. (Al Jazeera)"),
     ("Drone attacks kill 14 in West Kordofan",
      "Blamed on army-operated drones. (The Hindu)"),
@@ -174,17 +174,17 @@ GRID = [
 IN_BRIEF = [
     "Bangladesh clashes kill 2 ahead of Hasina return (Hindu)",
     "S&P cuts France's outlook to negative (France 24)",
-    "Largest US bank failure since 2024 (Guardian)",
+    "Thanksgiving travel peaks; 3m screened (AP)",
     "China: reunification cannot be stopped (Al Jazeera)",
     "SpaceX denies Iran used Starlink in attacks (CNBC)",
     "Europe plans first crewed spaceflights (Guardian)",
-    "OPEC+ set to hold oil output steady (National)",
+    "OPEC+ ends meeting with no 2027 quotas (AP)",
     "Qatar LNG still badly reduced; IEA warns on gas (BBC)",
     "Iran's rial hits 3 million to the dollar (BBC Persian)",
     "Laos leaves the UN least-developed list (SCMP)",
     "Japan's births rise for first time in 11 years (Japan Times)",
     "Dangote refinery plans Africa's biggest IPO (CNBC)",
-    "Palmeiras win the Copa Libertadores (FIFA)",
+    "NZ lead India by 243 in 2nd Test (AFP)",
     "France win the first Nations Championship (RFI)",
     "Bondi hero takes top bravery honour (BBC)",
     "100+ aftershocks rattle LA after M5.0 quake (BBC)",
@@ -305,8 +305,8 @@ def build() -> Path:
     draw.rectangle([MARGIN, y, RIGHT, y + 36], fill=NAVY)
     paste_picture(page, draw, "davis-cup.jpg", MARGIN, y, 120, 36)
     sport = ("SPORT  Italy beat Spain 2-1 for a fourth straight Davis Cup  -  "
-             "Palmeiras win the Libertadores  -  France take the Nations Championship")
-    markets = ("MARKETS  S&P 500 +1.6%  -  Shanghai +3.73%  -  Brent $90.84, down 21% in a month")
+             "NZ lead India by 243  -  France take the Nations Championship")
+    markets = ("MARKETS (FRI 27 NOV CLOSE)  S&P 500 +1.6%  -  Shanghai +3.73%  -  Brent $90.84")
     draw.text((MARGIN + 130, y + 3), sport, font=font(SANS_B, 11), fill=WHITE)
     draw.text((MARGIN + 130, y + 20), markets, font=font(SANS, 11),
               fill=WHITE)
@@ -314,9 +314,10 @@ def build() -> Path:
 
     # ---- Date check + footer -------------------------------------------
     check = ("DATE CHECK  Every story above was first reported on Sunday 29 November 2026, "
-             "checked against wire datelines (Reuters, AP, AFP, BBC, The Guardian, France 24, "
+             "checked against wire datelines (Reuters, AP, AFP, BBC, Guardian, France 24, "
              "Al Jazeera). Left out: the Kunar blast itself (Sat 28 Nov), "
-             "the Macy's parade (Thu 26 Nov).")
+             "the Macy's parade (Thu 26 Nov), the WHO measles report (Fri 27 Nov), "
+             "the Libertadores final (Sat 28 Nov).")
     cf2 = font(SANS_B, 10)
     y = draw_lines(draw, wrap(draw, check, cf2, RIGHT - MARGIN, 2), MARGIN,
                    y, cf2, RED, 13)
